@@ -1,4 +1,4 @@
-Welcome to the wiki of the Fluid Corpus Manipulation Toolbox for Max.
+Welcome to the wiki of the Fluid Corpus Manipulation Toolbox for PureData.
 
 <p align="center">
 <img src='https://learn.flucoma.org/img/onlylogo.svg' width='10%'/>
